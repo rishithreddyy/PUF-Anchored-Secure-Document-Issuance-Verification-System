@@ -27,6 +27,8 @@ These are the security problems the project aims to address.
 
 ## What exactly are we building?  
 
+<img src="image.png" width="350">  
+
 We are developing a secure document issuance and verification system with three major components.  
 
 1. FPGA hardware - Establishes the physical identity of the issuing device and performs crypographic operations.  
@@ -34,6 +36,8 @@ We are developing a secure document issuance and verification system with three 
 3. Blockchain - Maintains trusted public keys, document hashes and revocation records.  
 
 ## What is an FPGA?  
+
+<img src="image-1.png" width="350">  
 
 FPGA stands for Field Programmable Gate Array.  
 It is a programmable digital integrated circuit.  
@@ -76,6 +80,8 @@ ECDSA: Uses a private key to digitally sign that fingerprint
 The recipient can use the corresponding public key to verify the signature.  
 
 ## What is blockchain?  
+
+<img src="image-2.png" width="350">  
 
 Think of blockchain as a distributed digital record book.  
 Instead of keeping all trusted information in one college server, ertain information is recorded on a blockchain.  
